@@ -1,0 +1,30 @@
+{
+  "title": "",
+  "version": "1.0.0",
+  "primary_artist": "",
+  "writers": [
+    {
+      "name": "",
+      "role": "writer",
+      "share_percent": null
+    }
+  ],
+  "composers": [
+    {
+      "name": "",
+      "role": "composer",
+      "share_percent": null
+    }
+  ],
+  "release_date": "YYYY-MM-DD",
+  "language": "",
+  "genre": "",
+  "explicit_content": false,
+  "isrc": null,
+  "upc": null,
+  "audio_master_path": "audio_tracks/master_wav/",
+  "cover_art_path": "metadata/artwork/",
+  "rights_confirmed": false,
+  "rights_notes": "",
+  "distribution_status": "draft"
+}
