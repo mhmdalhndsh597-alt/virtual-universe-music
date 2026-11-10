@@ -1,0 +1,68 @@
+name: "مساهمة مبدع / Creator submission"
+description: "تقديم لحن أو كلمات أو إيقاع مع بيانات الحقوق / Submit a melody, lyrics, or beat with rights details"
+title: "[مساهمة / Submission]: "
+labels: [community-submission, rights-review]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## قبل الإرسال / Before submitting
+        أرسل مواد تملكها أو لديك إذن واضح لاستخدامها فقط. لا ترفع عقودًا سرية أو بيانات شخصية غير لازمة.
+        Submit only work you own or have clear permission to use. Do not upload confidential contracts or unnecessary personal data.
+  - type: input
+    id: contributor
+    attributes:
+      label: "الاسم أو الاسم الفني / Name or artist name"
+      placeholder: "مثال: محمد الهندسة / Example: Mohamed El-Handasa"
+    validations:
+      required: true
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: "نوع المساهمة / Contribution type"
+      options:
+        - "لحن خام / Raw melody"
+        - "كلمات / Written lyrics"
+        - "إيقاع أو توزيع / Beat or arrangement"
+        - "غلاف أو مادة فنية / Artwork"
+    validations:
+      required: true
+  - type: input
+    id: source_path
+    attributes:
+      label: "مسار الملف أو رابط المعاينة / File path or preview link"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "وصف المساهمة / Contribution description"
+      description: "اذكر الفكرة، اللغة، النوع، وأي اعتمادات مطلوبة / Include concept, language, genre, and requested credits"
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: "الحقوق والإذن / Rights and permission"
+      description: "اشرح ملكيتك أو الترخيص المتاح. لا تضع أسرارًا أو عقودًا خاصة / Explain ownership or available license. Do not post secrets or private contracts"
+    validations:
+      required: true
+  - type: dropdown
+    id: commercial_use
+    attributes:
+      label: "السماح بالاستخدام التجاري / Commercial use"
+      options:
+        - "نعم، بعد الموافقة والاعتماد / Yes, after approval and credit"
+        - "لا، استخدام غير تجاري فقط / No, non-commercial only"
+        - "غير محسوم بعد / Not decided yet"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "التأكيد / Confirmation"
+      options:
+        - label: "أؤكد أن المعلومات دقيقة وأنني لا أرفع مادة غير مصرح بها / I confirm the information is accurate and the work is authorized."
+          required: true
+        - label: "أوافق على مراجعة الحقوق قبل أي استخدام أو توزيع / I agree to rights review before any use or distribution."
+          required: true

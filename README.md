@@ -2,6 +2,11 @@
 
 مستودع خاص للإنتاج الموسيقي والتسويق ومساهمات المبدعين، تحت مظلة **شركة فوكس للإنتاج والتوزيع**.
 
+## بوابة المجتمع | Community portal
+افتح [بوابة موسيقى الكون الافتراضي](./docs/index.html) لاكتشاف مسار الإنتاج، معاينات الإصدارات، وإرسال مساهمة جديدة بالعربية أو الإنجليزية.
+
+The bilingual [Virtual Universe Music community portal](./docs/index.html) explains the production workflow, release metadata, and creator submission path.
+
 ## القيادة والملكية المعلنة
 وفق إفادة مالك المشروع، **محمد الهندسة (Mohamed El-Handasa)** هو مالك المشروع ومالك **شركة فوكس للإنتاج والتوزيع**، كما أنه الكاتب والملحن وصاحب الدور الإبداعي الكامل في أعمال المشروع. هذا توثيق لإفادة إدارة المشروع، وليس تحققًا مستقلاً من الملكية القانونية أو التسجيلات أو صلاحيات الشركة؛ تُحفظ وتُراجع مستندات التسجيل والملكية والتفويض لدى الجهات المختصة.
 
@@ -22,3 +27,7 @@
 
 ## المساهمات
 تُقبل المساهمات فقط عند وجود إذن أو ترخيص واضح. أرفق اسم المساهم ودوره ومصدر المادة والترخيص/التفويض. لا ترفع بيانات شخصية أو مواد غير مصرح بها. استخدم Discussions للمناقشات العامة مع عدم نشر أسرار أو بيانات خاصة.
+
+لإرسال مساهمة منظمة، استخدم [نموذج مساهمة المبدعين](https://github.com/mhmdalhndsh597-alt/virtual-universe-music/issues/new?template=community-submission.yml). تبقى كل مساهمة في حالة مراجعة حتى يتم توثيق الحقوق والاعتمادات.
+
+For a structured submission, use the [Creator submission form](https://github.com/mhmdalhndsh597-alt/virtual-universe-music/issues/new?template=community-submission.yml). Every contribution remains under review until rights and credits are documented.

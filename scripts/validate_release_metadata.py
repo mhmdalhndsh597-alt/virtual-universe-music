@@ -3,6 +3,8 @@
 import json, pathlib, sys, datetime
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FILES = sorted((ROOT / "metadata/releases").glob("release-*.json"))
+# The template is intentionally incomplete and is not a release manifest.
+FILES = [path for path in FILES if path.name != "release-template.json"]
 REQUIRED = {"title": str, "version": str, "primary_artist": str, "writers": list,
             "composers": list, "release_date": str, "explicit_content": bool,
             "rights_confirmed": bool, "distribution_status": str}
