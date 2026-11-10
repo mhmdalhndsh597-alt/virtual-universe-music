@@ -1,0 +1,30 @@
+name: مراجعة حقوق مادة
+description: تسجيل طلب مراجعة بيانات الحقوق قبل استخدام مادة أو نشرها
+title: "[مراجعة حقوق]: "
+labels: [rights-review]
+body:
+  - type: input
+    id: asset
+    attributes:
+      label: مسار المادة داخل المستودع
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: المؤلف/المالك أو المساهم
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: مرجع الإذن أو العقد (لا ترفع مستندات سرية عامة)
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: تأكيد
+      options:
+        - label: أؤكد أن البيانات دقيقة حسب علمي وأنني لم أشارك بيانات شخصية أو سرية غير لازمة.
+          required: true
