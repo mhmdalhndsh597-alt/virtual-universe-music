@@ -1,14 +1,24 @@
 # موسيقى الكون الافتراضي | Virtual Universe Music
 
-مستودع خاص للإنتاج الموسيقي والتسويق ومساهمات المبدعين، تحت مظلة **شركة فوكس للإنتاج والتوزيع**.
+مستودع خاص للإنتاج الموسيقي والتسويق ومساهمات المبدعين، تحت مظلة **شركة FOX للإنتاج والتوزيع**.
 
 ## بوابة المجتمع | Community portal
 افتح [بوابة موسيقى الكون الافتراضي](./docs/index.html) لاكتشاف مسار الإنتاج، معاينات الإصدارات، وإرسال مساهمة جديدة بالعربية أو الإنجليزية.
 
 The bilingual [Virtual Universe Music community portal](./docs/index.html) explains the production workflow, release metadata, and creator submission path.
 
+## الجودة والنشر | Quality and deployment
+شغّل `python scripts/check_project.py` لفحص الهوية والملفات والروابط الحساسة، ثم شغّل `python scripts/validate_release_metadata.py` لفحص سجلات الإصدارات. تنشر GitHub Actions بوابة `docs/` عند تفعيل GitHub Pages على مصدر **GitHub Actions**.
+
+Run `python scripts/check_project.py` for project identity, required-file, and secret-pattern checks, then run `python scripts/validate_release_metadata.py` for release manifests. GitHub Actions deploys `docs/` once GitHub Pages is enabled with **GitHub Actions** as the source.
+
 ## القيادة والملكية المعلنة
-وفق إفادة مالك المشروع، **محمد الهندسة (Mohamed El-Handasa)** هو مالك المشروع ومالك **شركة فوكس للإنتاج والتوزيع**، كما أنه الكاتب والملحن وصاحب الدور الإبداعي الكامل في أعمال المشروع. هذا توثيق لإفادة إدارة المشروع، وليس تحققًا مستقلاً من الملكية القانونية أو التسجيلات أو صلاحيات الشركة؛ تُحفظ وتُراجع مستندات التسجيل والملكية والتفويض لدى الجهات المختصة.
+وفق إفادة مالك المشروع، **محمد الهندسة (Mohamed El-Handasa)** هو مالك المشروع ومالك **شركة FOX للإنتاج والتوزيع**، كما أنه الكاتب والملحن وصاحب الدور الإبداعي الكامل في أعمال المشروع. هذا توثيق لإفادة إدارة المشروع، وليس تحققًا مستقلاً من الملكية القانونية أو التسجيلات أو صلاحيات الشركة؛ تُحفظ وتُراجع مستندات التسجيل والملكية والتفويض لدى الجهات المختصة.
+
+## هوية المشروع | Project identity
+**FOX** هو الاسم التجاري المستخدم داخل هذا المشروع بالصيغة الإنجليزية المعتمدة. تبقى الترجمة العربية لباقي المحتوى متاحة لتسهيل الوصول، لكن اسم العلامة لا يُعرّب.
+
+**FOX** is the canonical English brand name used throughout this project. Arabic translations remain available for accessibility, while the brand name itself stays unchanged.
 
 عبارتا «صدارة 98%» و«إحساس وعمق فني يتخطى 100%» توصيف ترويجي/رؤية فنية وليستا مقياسًا مستقلاً. إدارة فرع `main` تتبع صلاحيات المستودع وإعداداته؛ هذا الملف وحده لا يفرض حماية أو إشرافًا حصريًا.
 

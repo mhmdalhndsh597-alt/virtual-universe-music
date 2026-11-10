@@ -1,6 +1,6 @@
 const translations = {
   ar: {
-    brandSubtitle: "موسيقى الكون الافتراضي", navReleases: "الإصدارات", navCommunity: "المجتمع", navRights: "الحقوق",
+    brandSubtitle: "FOX — موسيقى الكون الافتراضي", skipLink: "تجاوز إلى المحتوى", navReleases: "الإصدارات", navCommunity: "المجتمع", navRights: "الحقوق",
     eyebrow: "إنتاج موسيقي • مجتمع مبدعين • حقوق واضحة", heroTitle: "نحوّل الأفكار الصوتية إلى إصدارات تستحق أن تُسمع.",
     heroText: "بوابة ثنائية اللغة للإنتاج الموسيقي، معاينات الاستماع، ومساهمات المبدعين مع مسار واضح لمراجعة الحقوق.",
     submitCta: "قدّم مساهمتك", repoCta: "استكشف المستودع", statOne: "إنتاج منظم", statTwo: "مساهمات قابلة للمراجعة", statThree: "حقوق قبل التوزيع",
@@ -12,7 +12,7 @@ const translations = {
     rightOne: "لا أسرار أو مفاتيح API داخل Git", rightTwo: "لا بيانات شخصية غير لازمة", rightThree: "اعتمادات وموافقات قابلة للتتبع", footerText: "إنتاج موسيقي وتسويق ومساهمات مجتمع المبدعين"
   },
   en: {
-    brandSubtitle: "Virtual Universe Music", navReleases: "Releases", navCommunity: "Community", navRights: "Rights",
+    brandSubtitle: "FOX — Virtual Universe Music", skipLink: "Skip to content", navReleases: "Releases", navCommunity: "Community", navRights: "Rights",
     eyebrow: "Music production • Creator community • Clear rights", heroTitle: "Turning sound ideas into releases worth hearing.",
     heroText: "A bilingual home for music production, listening previews, and creator submissions with a clear rights-review path.",
     submitCta: "Submit your work", repoCta: "Explore repository", statOne: "Organized production", statTwo: "Reviewable submissions", statThree: "Rights before release",
