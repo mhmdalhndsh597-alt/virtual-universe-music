@@ -1,0 +1,24 @@
+name: Validate release metadata
+on:
+  pull_request:
+    paths:
+      - 'metadata/releases/**'
+      - 'scripts/validate_release_metadata.py'
+      - '.github/workflows/validate-release-metadata.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'metadata/releases/**'
+      - 'scripts/validate_release_metadata.py'
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate release manifests
+        run: python scripts/validate_release_metadata.py
