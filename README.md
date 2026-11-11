@@ -38,6 +38,6 @@ Run `python scripts/check_project.py` for project identity, required-file, and s
 ## المساهمات
 تُقبل المساهمات فقط عند وجود إذن أو ترخيص واضح. أرفق اسم المساهم ودوره ومصدر المادة والترخيص/التفويض. لا ترفع بيانات شخصية أو مواد غير مصرح بها. استخدم Discussions للمناقشات العامة مع عدم نشر أسرار أو بيانات خاصة.
 
-لإرسال مساهمة منظمة، استخدم [نموذج مساهمة المبدعين](https://github.com/mhmdalhndsh597-alt/virtual-universe-music/issues/new?template=community-submission.yml). تبقى كل مساهمة في حالة مراجعة حتى يتم توثيق الحقوق والاعتمادات.
+لإرسال مساهمة منظمة، استخدم [مستودع المجتمع العام ونموذج مساهمة المبدعين](https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/issues/new?template=community-submission.yml). تبقى كل مساهمة في حالة مراجعة حتى يتم توثيق الحقوق والاعتمادات، ولا تنتقل إلى هذا المستودع الخاص إلا بعد الاعتماد.
 
-For a structured submission, use the [Creator submission form](https://github.com/mhmdalhndsh597-alt/virtual-universe-music/issues/new?template=community-submission.yml). Every contribution remains under review until rights and credits are documented.
+For a structured submission, use the [public community repository and Creator submission form](https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/issues/new?template=community-submission.yml). Every contribution remains under review until rights and credits are documented, and approved material is selectively promoted into this private repository.
