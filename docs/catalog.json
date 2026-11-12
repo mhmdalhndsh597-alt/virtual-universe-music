@@ -1,0 +1,10 @@
+{
+  "categories": [
+    {"id":"shaabi","ar":"شعبي","en":"Shaabi","descriptionAr":"إيقاعات وأعمال من اللون الشعبي.","descriptionEn":"Rhythms and releases in the Shaabi style."},
+    {"id":"calm","ar":"هادئ","en":"Calm","descriptionAr":"أعمال هادئة ومساحات صوتية للتأمل.","descriptionEn":"Calm tracks and reflective soundscapes."},
+    {"id":"romantic","ar":"رومانسي","en":"Romantic","descriptionAr":"ألحان ومشاعر رومانسية.","descriptionEn":"Romantic melodies and moods."},
+    {"id":"cinematic","ar":"سينمائي","en":"Cinematic","descriptionAr":"إيقاعات ومشاهد صوتية سينمائية.","descriptionEn":"Cinematic rhythms and soundscapes."}
+  ],
+  "tracks": [],
+  "lyrics": []
+}
