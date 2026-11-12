@@ -3,78 +3,143 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FOX Virtual Universe Music — بوابة الإنتاج الموسيقي ومساهمات مجتمع المبدعين.">
+  <meta name="description" content="FOX Virtual Universe Music — أعمال صوتية ومعاينات موسيقية، تعاون للمبدعين، ومعلومات واضحة عن الحقوق والتوزيع.">
   <meta name="theme-color" content="#102226">
-  <title>FOX Virtual Universe Music | موسيقى الكون الافتراضي</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FOX Music | موسيقى الكون الافتراضي">
+  <meta property="og:description" content="اكتشف الأعمال الصوتية، تعاون مع المبدعين، وتعرّف على مسار الحقوق والتوزيع.">
+  <title>FOX Music | موسيقى الكون الافتراضي</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">تجاوز إلى المحتوى</a>
   <header class="site-header">
-    <a class="brand" href="#main-content" aria-label="FOX Virtual Universe Music">
+    <a class="brand" href="#home" aria-label="FOX Music">
       <span class="brand-mark">FOX</span>
-      <span><strong>FOX Virtual Universe Music</strong><small data-i18n="brandSubtitle">موسيقى الكون الافتراضي</small></span>
+      <span><strong>FOX MUSIC</strong><small data-i18n="brandSubtitle">موسيقى الكون الافتراضي</small></span>
     </a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#releases" data-i18n="navReleases">الإصدارات</a>
-      <a href="studio.html" data-i18n="navStudio">FOX AI Studio</a>
-      <a href="#community" data-i18n="navCommunity">المجتمع</a>
-      <a href="#rights" data-i18n="navRights">الحقوق</a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#catalog" data-i18n="navCatalog">الأعمال</a>
+      <a href="#lyrics" data-i18n="navLyrics">الكلمات والألحان</a>
+      <a href="#creators" data-i18n="navCreators">المبدعون</a>
+      <a href="#rights" data-i18n="navRights">الحقوق والتوزيع</a>
     </nav>
-    <div class="language-switcher" role="group" aria-label="Language switcher">
-      <button class="lang-button active" data-lang="ar">العربية</button>
-      <button class="lang-button" data-lang="en">English</button>
+    <div class="header-actions">
+      <div class="language-switcher" role="group" aria-label="اختيار اللغة">
+        <button class="lang-button active" type="button" data-lang="ar">العربية</button>
+        <button class="lang-button" type="button" data-lang="en">English</button>
+      </div>
+      <a class="button button-small button-dark" href="#commercial" data-i18n="navOrder">طلب / شراء</a>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <section class="hero shell">
+    <section id="home" class="hero shell">
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="eyebrow">إنتاج موسيقي • مجتمع مبدعين • حقوق واضحة</p>
-        <h1 data-i18n="heroTitle">نحوّل الأفكار الصوتية إلى إصدارات تستحق أن تُسمع.</h1>
-        <p class="hero-text" data-i18n="heroText">بوابة ثنائية اللغة للإنتاج الموسيقي، معاينات الاستماع، ومساهمات المبدعين مع مسار واضح لمراجعة الحقوق.</p>
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">FOX · مساحة للموسيقى والتعاون</span></p>
+        <h1 data-i18n="heroTitle">صوتٌ يبدأ من فكرة، ويصل إلى العالم.</h1>
+        <p class="hero-text" data-i18n="heroText">استمع إلى معاينات الأعمال، استكشف ألوانًا موسيقية مختلفة، وتواصل مع المبدعين ضمن مسار يضع الحقوق والاعتمادات أولًا.</p>
         <div class="hero-actions">
-          <a class="button primary" href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/issues/new?template=community-submission.yml" data-i18n="submitCta">قدّم مساهمتك</a>
-          <a class="button secondary" href="studio.html" data-i18n="studioCta">افتح FOX AI Studio</a>
+          <a class="button button-primary" href="#catalog" data-i18n="listenCta">استكشف الأعمال</a>
+          <a class="button button-ghost" href="#creators" data-i18n="creatorCta">قدّم فكرة أو تعاونًا</a>
         </div>
+        <p class="hero-note" data-i18n="heroNote">المعاينات العامة فقط — ملفات الماستر والمواد غير المعتمدة لا تُنشر هنا.</p>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div>
-        <div class="sound-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="disc"><div class="disc-grooves"></div><span class="disc-label">FOX<br><small>MUSIC</small></span></div>
+        <span class="orbit orbit-a"></span><span class="orbit orbit-b"></span>
+        <span class="art-tag tag-one" data-i18n="artTagOne">صوتك</span>
+        <span class="art-tag tag-two" data-i18n="artTagTwo">فكرتك</span>
+        <span class="art-tag tag-three" data-i18n="artTagThree">فريقك</span>
       </div>
     </section>
 
-    <section class="shell stats" aria-label="Project overview">
-      <div><strong>01</strong><span data-i18n="statOne">إنتاج منظم</span></div>
-      <div><strong>02</strong><span data-i18n="statTwo">مساهمات قابلة للمراجعة</span></div>
-      <div><strong>03</strong><span data-i18n="statThree">حقوق قبل التوزيع</span></div>
+    <section class="shell trust-strip" aria-label="مبادئ المنصة">
+      <div><span class="strip-icon">♫</span><span data-i18n="trustOne">استماع سريع للمعاينات المنشورة</span></div>
+      <div><span class="strip-icon">✦</span><span data-i18n="trustTwo">تعاون ومساهمات للمبدعين</span></div>
+      <div><span class="strip-icon">✓</span><span data-i18n="trustThree">مراجعة الحقوق قبل الاستخدام</span></div>
     </section>
 
-    <section id="releases" class="shell section">
-      <div class="section-heading"><p class="eyebrow" data-i18n="releasesEyebrow">الاستوديو</p><h2 data-i18n="releasesTitle">من الفكرة إلى الإصدار</h2></div>
-      <div class="cards three">
-        <article class="card"><span class="icon">♫</span><h3 data-i18n="cardAudioTitle">مساهمات صوتية</h3><p data-i18n="cardAudioText">المحتوى العام المسموح بالمشاركة، دون كشف ملفات الماستر الخاصة.</p><a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/tree/main/community_submissions" data-i18n="browseLink">تصفح مساهمات المجتمع ←</a></article>
-        <article class="card"><span class="icon">✦</span><h3 data-i18n="cardMetadataTitle">بيانات وإرشادات</h3><p data-i18n="cardMetadataText">مسار واضح للوصف والاعتمادات والحقوق قبل أي اعتماد.</p><a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/blob/main/CONTRIBUTING.md" data-i18n="browseLink">اقرأ الإرشادات ←</a></article>
-        <article class="card"><span class="icon">◌</span><h3 data-i18n="cardArtworkTitle">مراجعة الحقوق</h3><p data-i18n="cardArtworkText">لا تنتقل أي مساهمة إلى الإنتاج الرسمي قبل المراجعة البشرية.</p><a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/blob/main/RIGHTS_AND_LICENSES.md" data-i18n="browseLink">راجع الحقوق ←</a></article>
+    <section id="catalog" class="shell section catalog-section">
+      <div class="section-heading heading-row">
+        <div><p class="eyebrow" data-i18n="catalogEyebrow">استوديو FOX</p><h2 data-i18n="catalogTitle">اختر مزاجك، ثم اضغط تشغيل.</h2></div>
+        <p data-i18n="catalogIntro">الأعمال التي تظهر هنا تُضاف بعد اعتماد بياناتها وحقوقها وملف المعاينة.</p>
+      </div>
+      <div id="genre-filters" class="genre-filters" role="group" aria-label="تصفية حسب النوع"></div>
+      <div id="track-list" class="track-grid" aria-live="polite" aria-busy="true"></div>
+      <p id="catalog-status" class="catalog-status" role="status" hidden></p>
+    </section>
+
+    <section id="lyrics" class="shell section lyrics-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="lyricsEyebrow">كلمات وألحان</p>
+        <h2 data-i18n="lyricsTitle">الفكرة تكبر حين يلتقي أصحابها.</h2>
+        <p data-i18n="lyricsIntro">مساحة للتعريف بكلمات أو لحن أصلي، وطلب تعاون من كاتب أو ملحن أو موزع. لا تُعرض الأعمال قبل موافقة أصحابها.</p>
+      </div>
+      <div id="lyrics-list" class="lyrics-grid" aria-live="polite"></div>
+      <div class="notice notice-soft">
+        <span class="notice-icon">✎</span>
+        <p data-i18n="lyricsNote">لا ترفع كلمات كاملة أو ملفات خاصة في مساحة عامة إلا إذا كنت تملك حق نشرها. استخدم نموذج المساهمة لمشاركة نبذة غير حساسة وبيانات الاعتماد.</p>
+        <a class="text-link" href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/issues/new?template=community-submission.yml" target="_blank" rel="noopener noreferrer" data-i18n="submitLyrics">قدّم فكرة للمراجعة ←</a>
       </div>
     </section>
 
-    <section id="community" class="shell section community-section">
-      <div class="section-heading"><p class="eyebrow" data-i18n="communityEyebrow">المجتمع</p><h2 data-i18n="communityTitle">صوتك جزء من الكون</h2><p data-i18n="communityText">أرسل لحنًا خامًا أو كلمات أو إيقاعًا. نراجع الإذن والترخيص أولًا، ثم نحدد المسار المناسب للتطوير.</p></div>
-      <div class="submission-grid">
-        <div class="submission-step"><span>01</span><div><h3 data-i18n="stepOneTitle">أرسل الفكرة</h3><p data-i18n="stepOneText">استخدم نموذج المساهمة وأضف وصفًا واضحًا ومصدر المادة.</p></div></div>
-        <div class="submission-step"><span>02</span><div><h3 data-i18n="stepTwoTitle">مراجعة الحقوق</h3><p data-i18n="stepTwoText">لا نستخدم مادة تجارية قبل وجود إذن أو ترخيص واضح.</p></div></div>
-        <div class="submission-step"><span>03</span><div><h3 data-i18n="stepThreeTitle">تطوير وإصدار</h3><p data-i18n="stepThreeText">عند الموافقة، تُحفظ الاعتمادات ويُحدد مسار الإنتاج.</p></div></div>
+    <section id="creators" class="section creators-section">
+      <div class="shell creators-layout">
+        <div>
+          <p class="eyebrow" data-i18n="creatorEyebrow">للمبدعين والملحنين</p>
+          <h2 data-i18n="creatorTitle">من أول سطر إلى تعاون واضح.</h2>
+          <p class="section-copy" data-i18n="creatorIntro">قدّم كلمات، لحنًا خامًا، إيقاعًا، أو فكرة تعاون. كل مساهمة تمر بمراجعة بشرية للحقوق والاعتمادات قبل الانتقال إلى أي استخدام تجاري.</p>
+          <a class="button button-light" href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/issues/new?template=community-submission.yml" target="_blank" rel="noopener noreferrer" data-i18n="submitWork">افتح نموذج مساهمة المبدعين</a>
+        </div>
+        <div class="steps-card">
+          <div class="step"><b>01</b><div><h3 data-i18n="stepOneTitle">عرّف بالفكرة</h3><p data-i18n="stepOneText">حدّد نوع العمل ودورك ومصدر المادة.</p></div></div>
+          <div class="step"><b>02</b><div><h3 data-i18n="stepTwoTitle">وثّق الحقوق</h3><p data-i18n="stepTwoText">أرفق الإذن أو الترخيص والاعتمادات المطلوبة.</p></div></div>
+          <div class="step"><b>03</b><div><h3 data-i18n="stepThreeTitle">راجع التعاون</h3><p data-i18n="stepThreeText">تُناقش الشروط كتابةً قبل التسجيل أو الاستخدام التجاري.</p></div></div>
+        </div>
       </div>
     </section>
 
-    <section id="rights" class="shell section rights-section">
-      <div class="rights-panel"><p class="eyebrow" data-i18n="rightsEyebrow">الثقة أولًا</p><h2 data-i18n="rightsTitle">إبداع مفتوح، وحقوق محفوظة.</h2><p data-i18n="rightsText">هذا المشروع لا ينشئ أرقام ISRC أو UPC، ولا يعتبر نجاح الفحص إثباتًا قانونيًا للملكية. كل إصدار يمر بمراجعة بشرية قبل التوزيع.</p><a class="text-link" href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/blob/main/CONTRIBUTING.md" data-i18n="guidelinesLink">اقرأ إرشادات المساهمة ←</a></div>
-      <div class="rights-list"><div><span>✓</span><p data-i18n="rightOne">لا أسرار أو مفاتيح API داخل Git</p></div><div><span>✓</span><p data-i18n="rightTwo">لا بيانات شخصية غير لازمة</p></div><div><span>✓</span><p data-i18n="rightThree">اعتمادات وموافقات قابلة للتتبع</p></div></div>
+    <section id="commercial" class="shell section commercial-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="commercialEyebrow">الطلبات والتعاون التجاري</p>
+        <h2 data-i18n="commercialTitle">اطلب عملًا أو توزيعًا بشروط واضحة.</h2>
+        <p data-i18n="commercialIntro">جهّزنا مكان هذه الخدمات، لكن لم تُضف بعد جهة شراء أو وسيلة دفع أو رابط تواصل تجاري معتمد؛ لذلك لن نوجّه الزوار إلى قناة غير موثقة.</p>
+      </div>
+      <div class="commercial-grid">
+        <article class="commercial-card"><span class="commercial-icon">◉</span><h3 data-i18n="purchaseTitle">شراء أو ترخيص</h3><p data-i18n="purchaseText">تُفعّل بعد إضافة الأعمال المتاحة والأسعار وشروط الترخيص ورابط الدفع المعتمد.</p><button class="button button-disabled" type="button" disabled aria-describedby="commerce-hold" data-i18n="purchaseDisabled">غير متاح بعد</button></article>
+        <article class="commercial-card"><span class="commercial-icon">⇢</span><h3 data-i18n="distributionTitle">طلب توزيع</h3><p data-i18n="distributionText">تُفعّل بعد تحديد قناة الطلب الرسمية ونطاق الخدمة والمواد المطلوبة.</p><button class="button button-disabled" type="button" disabled aria-describedby="commerce-hold" data-i18n="distributionDisabled">بانتظار قناة الطلب</button></article>
+        <article class="commercial-card sponsor-card"><span class="commercial-icon">♡</span><h3 data-i18n="sponsorTitle">رعاية ودعم</h3><p data-i18n="sponsorText">أُضيف إعداد GitHub Funding إلى المستودع. صفحة الرعاية لا تُظهر حاليًا وسيلة دفع مفعّلة، لذلك الزر غير نشط حتى تفعيل الحساب.</p><a class="button button-disabled" href="https://github.com/sponsors/mhmdalhndsh597-alt" aria-disabled="true" tabindex="-1" data-i18n="sponsorDisabled">بانتظار تفعيل الرعاية</a></article>
+      </div>
+      <p id="commerce-hold" class="commerce-hold" data-i18n="commerceHold">حالة صريحة: لا يوجد شراء أو تحويل مالي مفعّل على الموقع الآن.</p>
+    </section>
+
+    <section id="rights" class="section rights-section">
+      <div class="shell rights-layout">
+        <div class="rights-copy">
+          <p class="eyebrow" data-i18n="rightsEyebrow">الحقوق أولًا</p>
+          <h2 data-i18n="rightsTitle">الإبداع مفتوح. الحقوق محفوظة لأصحابها.</h2>
+          <p data-i18n="rightsText">النشر أو المشاركة لا ينقلان الملكية. لا يثبت المستودع وحده الملكية القانونية ولا يصدر أرقام ISRC أو UPC؛ تُوثّق الحقوق والاعتمادات ويُراجع كل إصدار قبل إرساله إلى موزع مخوّل.</p>
+          <a class="button button-light" href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community/blob/main/RIGHTS_AND_LICENSES.md" target="_blank" rel="noopener noreferrer" data-i18n="rightsCta">اقرأ سياسة الحقوق والترخيص</a>
+        </div>
+        <div class="rights-list">
+          <div><span>✓</span><p data-i18n="rightOne">لا تُنشر ملفات الماستر الخاصة.</p></div>
+          <div><span>✓</span><p data-i18n="rightTwo">تُحفظ أسماء المبدعين وأدوارهم واعتماداتهم.</p></div>
+          <div><span>✓</span><p data-i18n="rightThree">لا استخدام تجاري قبل وجود إذن أو ترخيص مناسب.</p></div>
+          <div><span>✓</span><p data-i18n="rightFour">التوزيع العالمي يتم عبر موزع/جهة مخوّلة وبعد التحقق.</p></div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer shell"><span>© FOX Virtual Universe Music</span><span data-i18n="footerText">إنتاج موسيقي وتسويق ومساهمات مجتمع المبدعين</span><a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community">مجتمع GitHub</a></footer>
-  <script src="app.js"></script>
+  <footer class="footer shell">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">FOX</span><span><strong>FOX MUSIC</strong><small>Virtual Universe Music</small></span></a>
+    <p data-i18n="footerText">منصة موسيقى ومجتمع مبدعين — مع مراجعة واضحة للحقوق.</p>
+    <div class="footer-links">
+      <a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/mhmdalhndsh597-alt/virtual-universe-music-community" target="_blank" rel="noopener noreferrer" data-i18n="communityLink">مجتمع المبدعين</a>
+    </div>
+  </footer>
 </body>
 </html>
