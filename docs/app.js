@@ -3,6 +3,7 @@ const filterRoot = document.querySelector("#genre-filters");
 const trackRoot = document.querySelector("#track-list");
 const catalogStatus = document.querySelector("#catalog-status");
 const lyricsRoot = document.querySelector("#lyrics-list");
+const socialRoot = document.querySelector("#social-profiles");
 
 const translations = {
   ar: {
@@ -12,7 +13,7 @@ const translations = {
     lyricsEyebrow:"كلمات وألحان", lyricsTitle:"الفكرة تكبر حين يلتقي أصحابها.", lyricsIntro:"مساحة للتعريف بكلمات أو لحن أصلي، وطلب تعاون من كاتب أو ملحن أو موزع. لا تُعرض الأعمال قبل موافقة أصحابها.", lyricsNote:"لا ترفع كلمات كاملة أو ملفات خاصة في مساحة عامة إلا إذا كنت تملك حق نشرها. استخدم نموذج المساهمة لمشاركة نبذة غير حساسة وبيانات الاعتماد.", submitLyrics:"قدّم فكرة للمراجعة ←", creatorEyebrow:"للمبدعين والملحنين", creatorTitle:"من أول سطر إلى تعاون واضح.", creatorIntro:"قدّم كلمات، لحنًا خامًا، إيقاعًا، أو فكرة تعاون. كل مساهمة تمر بمراجعة بشرية للحقوق والاعتمادات قبل الانتقال إلى أي استخدام تجاري.", submitWork:"افتح نموذج مساهمة المبدعين", stepOneTitle:"عرّف بالفكرة", stepOneText:"حدّد نوع العمل ودورك ومصدر المادة.", stepTwoTitle:"وثّق الحقوق", stepTwoText:"أرفق الإذن أو الترخيص والاعتمادات المطلوبة.", stepThreeTitle:"راجع التعاون", stepThreeText:"تُناقش الشروط كتابةً قبل التسجيل أو الاستخدام التجاري.",
     commercialEyebrow:"الطلبات والتعاون التجاري", commercialTitle:"اطلب عملًا أو توزيعًا بشروط واضحة.", commercialIntro:"جهّزنا مكان هذه الخدمات، لكن لم تُضف بعد جهة شراء أو وسيلة دفع أو رابط تواصل تجاري معتمد؛ لذلك لن نوجّه الزوار إلى قناة غير موثقة.", purchaseTitle:"شراء أو ترخيص", purchaseText:"تُفعّل بعد إضافة الأعمال المتاحة والأسعار وشروط الترخيص ورابط الدفع المعتمد.", purchaseDisabled:"غير متاح بعد", distributionTitle:"طلب توزيع", distributionText:"تُفعّل بعد تحديد قناة الطلب الرسمية ونطاق الخدمة والمواد المطلوبة.", distributionDisabled:"بانتظار قناة الطلب", sponsorTitle:"رعاية ودعم", sponsorText:"أُضيف إعداد GitHub Funding إلى المستودع. صفحة الرعاية لا تُظهر حاليًا وسيلة دفع مفعّلة، لذلك الزر غير نشط حتى تفعيل الحساب.", sponsorDisabled:"بانتظار تفعيل الرعاية", commerceHold:"حالة صريحة: لا يوجد شراء أو تحويل مالي مفعّل على الموقع الآن.",
     rightsEyebrow:"الحقوق أولًا", rightsTitle:"الإبداع مفتوح. الحقوق محفوظة لأصحابها.", rightsText:"النشر أو المشاركة لا ينقلان الملكية. لا يثبت المستودع وحده الملكية القانونية ولا يصدر أرقام ISRC أو UPC؛ تُوثّق الحقوق والاعتمادات ويُراجع كل إصدار قبل إرساله إلى موزع مخوّل.", rightsCta:"اقرأ سياسة الحقوق والترخيص", rightOne:"لا تُنشر ملفات الماستر الخاصة.", rightTwo:"تُحفظ أسماء المبدعين وأدوارهم واعتماداتهم.", rightThree:"لا استخدام تجاري قبل وجود إذن أو ترخيص مناسب.", rightFour:"التوزيع العالمي يتم عبر موزع/جهة مخوّلة وبعد التحقق.", footerText:"منصة موسيقى ومجتمع مبدعين — مع مراجعة واضحة للحقوق.", communityLink:"مجتمع المبدعين",
-    allGenres:"كل الأنواع", noTracks:"لا توجد معاينات منشورة لهذا النوع بعد. ستظهر الأعمال هنا بعد اعتمادها وإضافة ملف المعاينة.", noLyrics:"لا توجد كلمات أو ألحان عامة منشورة حاليًا.", playLabel:"استمع إلى المعاينة", credits:"الاعتمادات", notReady:"غير متاح حاليًا"
+    allGenres:"كل الأنواع", noTracks:"لا توجد معاينات منشورة لهذا النوع بعد. ستظهر الأعمال هنا بعد اعتمادها وإضافة ملف المعاينة.", noLyrics:"لا توجد كلمات أو ألحان عامة منشورة حاليًا.", playLabel:"استمع إلى المعاينة", credits:"الاعتمادات", notReady:"غير متاح حاليًا", officialProfiles:"الحسابات الرسمية", openProfile:"فتح الحساب الرسمي"
   },
   en: {
     skipLink:"Skip to content", brandSubtitle:"Virtual Universe Music", navCatalog:"Releases", navLyrics:"Lyrics & melodies", navCreators:"Creators", navRights:"Rights & distribution", navOrder:"Order / buy",
@@ -21,13 +22,14 @@ const translations = {
     lyricsEyebrow:"Lyrics & melodies", lyricsTitle:"Ideas grow when creators meet.", lyricsIntro:"Introduce original lyrics or a melody and find a writer, composer, or producer to collaborate with. Work is not displayed without the creator's consent.", lyricsNote:"Do not upload complete lyrics or private files publicly unless you have the right to share them. Use the submission form for a non-sensitive overview and credits.", submitLyrics:"Submit an idea for review →", creatorEyebrow:"For creators and composers", creatorTitle:"From the first line to a clear collaboration.", creatorIntro:"Share lyrics, a raw melody, a beat, or a collaboration idea. Every contribution receives human rights and credit review before any commercial use.", submitWork:"Open creator submission form", stepOneTitle:"Describe the idea", stepOneText:"Choose a work type and identify your role and source.", stepTwoTitle:"Document the rights", stepTwoText:"Include permission or license details and required credits.", stepThreeTitle:"Review the collaboration", stepThreeText:"Agree terms in writing before recording or commercial use.",
     commercialEyebrow:"Orders and commercial collaboration", commercialTitle:"Request a release or distribution with clear terms.", commercialIntro:"We prepared the service areas, but no approved sales channel, payment method, or business contact has been supplied. Visitors will not be sent to an unverified destination.", purchaseTitle:"Purchase or license", purchaseText:"Activates after available releases, prices, license terms, and an approved payment link are added.", purchaseDisabled:"Not available yet", distributionTitle:"Distribution request", distributionText:"Activates after the official request channel, scope, and required materials are confirmed.", distributionDisabled:"Waiting for request channel", sponsorTitle:"Sponsorship and support", sponsorText:"GitHub Funding configuration is in the repository. No active payment option is currently shown on the sponsorship page, so this button remains inactive until enrollment is enabled.", sponsorDisabled:"Waiting for sponsorship activation", commerceHold:"Status: online purchases and money transfers are not active on this site.",
     rightsEyebrow:"Rights first", rightsTitle:"Creativity is open. Rights stay with their owners.", rightsText:"Publication or sharing does not transfer ownership. The repository alone is not legal proof of ownership and does not issue ISRC or UPC codes. Rights and credits are documented, and each release is reviewed before submission to an authorized distributor.", rightsCta:"Read rights and licensing policy", rightOne:"Private master files are not published.", rightTwo:"Creator names, roles, and credits are preserved.", rightThree:"No commercial use without appropriate permission or license.", rightFour:"Global distribution requires verification and an authorized distributor.", footerText:"A music platform and creator community with a clear rights-review process.", communityLink:"Creator community",
-    allGenres:"All genres", noTracks:"There are no published previews in this category yet. Approved releases will appear here after a preview file is added.", noLyrics:"No public lyrics or melodies are published yet.", playLabel:"Listen to preview", credits:"Credits", notReady:"Not currently available"
+    allGenres:"All genres", noTracks:"There are no published previews in this category yet. Approved releases will appear here after a preview file is added.", noLyrics:"No public lyrics or melodies are published yet.", playLabel:"Listen to preview", credits:"Credits", notReady:"Not currently available", officialProfiles:"Official profiles", openProfile:"Open official profile"
   }
 };
 
 let catalog = { categories: [], tracks: [], lyrics: [] };
 let activeGenre = "all";
 let currentLanguage = "ar";
+let socialProfiles = [];
 
 function safeText(value, fallback = "") {
   return typeof value === "string" ? value : fallback;
@@ -60,6 +62,7 @@ function applyLanguage(language) {
   });
   try { localStorage.setItem("vum-language", currentLanguage); } catch { /* Storage may be disabled. */ }
   renderCatalog();
+  renderSocialProfiles();
 }
 
 function makeElement(tag, className, text) {
@@ -145,6 +148,35 @@ function renderCatalog() {
   tracks.forEach((track) => trackRoot.append(renderTrack(track)));
 }
 
+function renderSocialProfiles() {
+  if (!socialRoot) return;
+  socialRoot.replaceChildren();
+  socialProfiles.filter((profile) => profile && profile.enabled === true).forEach((profile) => {
+    const url = safeWebUrl(profile.url);
+    if (!url) return;
+    const label = currentLanguage === "ar" ? safeText(profile.nameAr, profile.platform) : safeText(profile.nameEn, profile.platform);
+    const link = makeElement("a", "social-profile-link", label);
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", `${translations[currentLanguage].openProfile}: ${label}`);
+    socialRoot.append(link);
+  });
+}
+
+async function loadSocialProfiles() {
+  if (!socialRoot) return;
+  try {
+    const response = await fetch("./config/social-profiles.json", { cache: "no-store" });
+    if (!response.ok) throw new Error(`social profiles HTTP ${response.status}`);
+    const data = await response.json();
+    socialProfiles = Array.isArray(data.profiles) ? data.profiles : [];
+    renderSocialProfiles();
+  } catch (error) {
+    console.error("FOX official profiles could not be loaded.", error);
+  }
+}
+
 function renderLyrics() {
   if (!lyricsRoot) return;
   lyricsRoot.replaceChildren();
@@ -192,3 +224,4 @@ let savedLanguage = "ar";
 try { savedLanguage = localStorage.getItem("vum-language") || "ar"; } catch { /* Storage may be disabled. */ }
 applyLanguage(savedLanguage);
 loadCatalog();
+loadSocialProfiles();
