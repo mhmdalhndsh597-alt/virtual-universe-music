@@ -26,10 +26,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      # Pages must be enabled in repository settings; GITHUB_TOKEN cannot create the site.
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload portal artifact
         uses: actions/upload-pages-artifact@v3
         with:
