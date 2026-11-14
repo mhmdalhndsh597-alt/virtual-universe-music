@@ -16,9 +16,9 @@
       "nameEn": "YouTube channel - Mohamed El Handasa",
       "url": "https://www.youtube.com/@عادات--وتقاليد",
       "official": true,
-      "enabled": true,
+      "enabled": false,
       "liveChecked": false,
-      "verificationNote": "الرابط كما ورد في ملف الروابط؛ أعاد 404 أثناء الفحص بتاريخ 2026-11-12."
+      "verificationNote": "تم تعطيل العرض مؤقتًا لأن الرابط أعاد 404؛ يُعاد تفعيله بعد تزويد رابط القناة الصحيح."
     },
     {
       "id": "soundcloud-mohamed-el-handasa",
