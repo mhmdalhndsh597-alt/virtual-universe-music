@@ -12,6 +12,11 @@ The bilingual [Virtual Universe Music community portal](./docs/index.html) expla
 
 Run `python scripts/check_project.py` for project identity, required-file, and secret-pattern checks, then run `python scripts/validate_release_metadata.py` for release manifests. GitHub Actions deploys `docs/` once GitHub Pages is enabled with **GitHub Actions** as the source.
 
+## وكلاء الذكاء الاصطناعي | AI agents
+توجد طبقة وكلاء آمنة في `ai_agents/` لفحص الكتالوج والحقوق وبيانات الإصدارات وفرز مساهمات المجتمع. تُنتج التقارير والتوصيات فقط؛ لا تملك صلاحية الدمج أو النشر أو اتخاذ قرار حقوق تلقائي. راجع [`automation_core/AI_AGENTS.md`](automation_core/AI_AGENTS.md) وشغّل `python scripts/run_ai_agents.py --agent all`.
+
+The `ai_agents/` layer provides safe reports for catalog, rights, release, and community-submission review. Agents cannot merge, publish, access secrets, or make rights decisions automatically. See [`automation_core/AI_AGENTS.md`](automation_core/AI_AGENTS.md) and run `python scripts/run_ai_agents.py --agent all`.
+
 ## القيادة والملكية المعلنة
 وفق إفادة مالك المشروع، **محمد الهندسة (Mohamed El-Handasa)** هو مالك المشروع ومالك **شركة FOX للإنتاج والتوزيع**، كما أنه الكاتب والملحن وصاحب الدور الإبداعي الكامل في أعمال المشروع. هذا توثيق لإفادة إدارة المشروع، وليس تحققًا مستقلاً من الملكية القانونية أو التسجيلات أو صلاحيات الشركة؛ تُحفظ وتُراجع مستندات التسجيل والملكية والتفويض لدى الجهات المختصة.
 

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "FOX Virtual Universe Music",
+  "language": ["ar", "en"],
+  "agents": [
+    {
+      "id": "catalog-curator",
+      "name_ar": "وكيل أمين الكتالوج",
+      "name_en": "Catalog Curator Agent",
+      "purpose": "Inspect catalog structure and identify missing media or metadata links.",
+      "risk": "low",
+      "autonomy": "report_only",
+      "human_approval_required": false
+    },
+    {
+      "id": "rights-reviewer",
+      "name_ar": "وكيل مراجعة الحقوق",
+      "name_en": "Rights Review Agent",
+      "purpose": "Detect incomplete rights ledger rows and suspicious share totals before release review.",
+      "risk": "high",
+      "autonomy": "recommend_only",
+      "human_approval_required": true
+    },
+    {
+      "id": "release-auditor",
+      "name_ar": "وكيل تدقيق الإصدار",
+      "name_en": "Release Audit Agent",
+      "purpose": "Run release manifest checks and explain blocking metadata issues.",
+      "risk": "medium",
+      "autonomy": "report_only",
+      "human_approval_required": false
+    },
+    {
+      "id": "community-triage",
+      "name_ar": "وكيل فرز مساهمات المجتمع",
+      "name_en": "Community Triage Agent",
+      "purpose": "Classify a structured submission for human review without merging, publishing, or contacting contributors.",
+      "risk": "high",
+      "autonomy": "recommend_only",
+      "human_approval_required": true
+    }
+  ],
+  "global_safety": {
+    "no_network_by_default": true,
+    "no_secret_access": true,
+    "no_auto_merge": true,
+    "no_auto_publish": true,
+    "no_payment_or_wallet_actions": true,
+    "human_rights_decision_required": true
+  }
+}
