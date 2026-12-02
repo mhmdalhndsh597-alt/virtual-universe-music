@@ -1,0 +1,32 @@
+name: FOX AI agent review
+
+on:
+  pull_request:
+    paths:
+      - 'ai_agents/**'
+      - 'metadata/**'
+      - 'docs/catalog.json'
+      - 'community_submissions/**'
+      - 'scripts/run_ai_agents.py'
+      - '.github/workflows/ai-agent-review.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    name: Run safe FOX agent reports
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Run agents
+        run: python scripts/run_ai_agents.py --agent all --output ai-agent-report.json
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fox-ai-agent-report
+          path: ai-agent-report.json
+          if-no-files-found: ignore
